@@ -15,7 +15,7 @@ public class GestionEvenements implements ActionListener {
 		this.ecran = ecran;
 	}
 	
-	@override
+	@Override
 	public void actionPerformed(ActionEvent e) {
 		String touche = e.getActionCommand();
 		
@@ -36,14 +36,14 @@ public class GestionEvenements implements ActionListener {
 	}
 	
 	private void ajouterChiffre (String chiffre) {
-		if (nouvelAfficjage) {
+		if (nouvelAffichage) {
 			ecran.setText("");
-			nouvelAffichage = false
-		}if (ecran.getText().equals("0")) {
+			nouvelAffichage = false;
+		}
+		if (ecran.getText().equals("0")) {
 			ecran.setText("");
 		}
 		ecran.setText(ecran.getText() + chiffre);
-		
 	}
 	
 	private void calculerResultat () {
@@ -74,7 +74,7 @@ public class GestionEvenements implements ActionListener {
 	
 	private String formater (double valeur) {
 		if (valeur == (long)valeur) {
-			retuer String.valueOf((long)valeur);
+			return String.valueOf((long)valeur);
 		}
 		return String.valueOf(valeur);
 	}
