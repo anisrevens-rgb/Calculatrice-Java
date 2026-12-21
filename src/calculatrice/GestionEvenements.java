@@ -1,3 +1,4 @@
+
 package calculatrice;
 
 import javax.swing.JTextField;
@@ -11,7 +12,7 @@ public class GestionEvenements implements ActionListener {
 	private String operateur = "";
 	private boolean nouvelAffichage = false;
 	
-	public GestionEvenements (JTextFiled ecran) {
+	public GestionEvenements (JTextField ecran) {
 		this.ecran = ecran;
 	}
 	
@@ -19,7 +20,7 @@ public class GestionEvenements implements ActionListener {
 	public void actionPerformed(ActionEvent e) {
 		String touche = e.getActionCommand();
 		
-		if(touche.equals("C")) {
+		if(touche.equals("Effacer")) {
 			reinitialiser();
 		}else if (touche.equals("=")) {
 			calculerResultat();
